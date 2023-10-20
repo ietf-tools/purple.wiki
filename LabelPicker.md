@@ -20,6 +20,6 @@
 
 The `LabelPicker` component provides a combobox to manage a set of labels.
 
-The `Labels` prop is a list of objects that should include at least `slug` and `color` fields.
+The `Labels` prop is a list of objects that should include at least `id`, `slug`, and `color` fields.
 
-The `modelValue` prop is a list of `slug` values that are currently selected.
+The `modelValue` prop is a list of `id` values that are currently selected.
