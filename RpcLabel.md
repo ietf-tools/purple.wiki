@@ -1,4 +1,4 @@
-# Label
+# RpcLabel
 
 ## Props
 

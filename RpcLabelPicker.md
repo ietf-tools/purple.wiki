@@ -1,4 +1,4 @@
-# LabelPicker
+# RpcLabelPicker
 
 ## Props
 

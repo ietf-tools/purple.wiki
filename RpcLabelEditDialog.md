@@ -1,4 +1,4 @@
-# LabelEditDialog
+# RpcLabelEditDialog
 
 ## Props
 
