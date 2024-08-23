@@ -5,7 +5,7 @@
 | Prop name   | Description | Type    | Values | Default |
 | ----------- | ----------- | ------- | ------ | ------- |
 | isShown     |             | boolean | -      | false   |
-| submissions |             | array   | -      |         |
+| submissions |             | Array   | -      |         |
 
 ## Events
 

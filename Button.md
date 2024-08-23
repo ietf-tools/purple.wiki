@@ -2,9 +2,9 @@
 
 ## Props
 
-| Prop name | Description | Type   | Values | Default   |
-| --------- | ----------- | ------ | ------ | --------- |
-| btnType   |             | string | -      | 'default' |
+| Prop name | Description | Type           | Values | Default   |
+| --------- | ----------- | -------------- | ------ | --------- |
+| btnType   |             | TSTypeOperator | -      | 'default' |
 
 ## Slots
 

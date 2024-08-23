@@ -4,7 +4,7 @@
 
 | Prop name | Description | Type    | Values | Default                              |
 | --------- | ----------- | ------- | ------ | ------------------------------------ |
-| isShown   |             | boolean | -      | false                                |
+| isShown   |             | boolean | -      |                                      |
 | title     |             | string  | -      | 'Confirm'                            |
 | caption   |             | string  | -      | 'Are you sure you want to continue?' |
 

@@ -2,18 +2,10 @@
 
 ## Props
 
-| Prop name | Description            | Type    | Values | Default |
-| --------- | ---------------------- | ------- | ------ | ------- |
-| opts      | Dialog Options         | object  | -      | {}      |
-| isShown   | Modal Visibility State | boolean | -      | false   |
-
-## Events
-
-| Event name     | Properties | Description |
-| -------------- | ---------- | ----------- |
-| update:isShown |            |
-| closeOk        |            |
-| closeCancel    |            |
+| Prop name | Description | Type                | Values | Default       |
+| --------- | ----------- | ------------------- | ------ | ------------- |
+| opts      |             | TSIndexedAccessType | -      | () =&gt; ({}) |
+| isShown   |             | boolean             | -      | false         |
 
 ---
 

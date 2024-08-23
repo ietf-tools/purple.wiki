@@ -2,9 +2,9 @@
 
 ## Props
 
-| Prop name | Description | Type    | Values | Default |
-| --------- | ----------- | ------- | ------ | ------- |
-| document  |             | object  | -      |         |
-| selected  |             | boolean | -      |         |
+| Prop name | Description | Type             | Values | Default |
+| --------- | ----------- | ---------------- | ------ | ------- |
+| document  |             | DocumentCardType | -      |         |
+| selected  |             | boolean          | -      |         |
 
 ---

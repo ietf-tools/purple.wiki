@@ -2,8 +2,8 @@
 
 ## Props
 
-| Prop name  | Description | Type   | Values | Default |
-| ---------- | ----------- | ------ | ------ | ------- |
-| assignment |             | object | -      |         |
+| Prop name  | Description | Type                     | Values | Default |
+| ---------- | ----------- | ------------------------ | ------ | ------- |
+| assignment |             | AssignmentResolvedPerson | -      |         |
 
 ---

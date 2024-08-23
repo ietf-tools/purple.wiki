@@ -4,7 +4,7 @@
 
 | Prop name | Description | Type  | Values | Default |
 | --------- | ----------- | ----- | ------ | ------- |
-| documents |             | array | -      |         |
+| documents |             | Array | -      |         |
 
 ## Events
 

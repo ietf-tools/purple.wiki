@@ -4,10 +4,10 @@
 
 | Prop name | Description                                        | Type    | Values | Default |
 | --------- | -------------------------------------------------- | ------- | ------ | ------- |
-| data      | Rows to display                                    | array   | -      | []      |
-| columns   | Column definitions                                 | array   | -      | []      |
-| rowKey    | The property to use as the unique key for each row | string  | -      | 'id'    |
-| loading   | Whether to show the loading animation or not       | boolean | -      | false   |
+| columns   | Column definitions                                 | Array   | -      |         |
+| data      |                                                    | Array   | -      |         |
+| rowKey    | The property to use as the unique key for each row | string  | -      |         |
+| loading   | Whether to show the loading animation or not       | boolean | -      |         |
 
 ---
 

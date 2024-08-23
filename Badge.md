@@ -2,10 +2,10 @@
 
 ## Props
 
-| Prop name | Description         | Type   | Values | Default  |
-| --------- | ------------------- | ------ | ------ | -------- |
-| label     | Label text          | string | -      | ''       |
-| color     | Tailwind color name | string | -      | 'violet' |
+| Prop name | Description         | Type      | Values | Default  |
+| --------- | ------------------- | --------- | ------ | -------- |
+| label     | Label text          | string    | -      | ''       |
+| color     | Tailwind color name | ColorEnum | -      | 'violet' |
 
 ## Slots
 
