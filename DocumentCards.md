@@ -5,6 +5,7 @@
 | Prop name | Description | Type  | Values | Default |
 | --------- | ----------- | ----- | ------ | ------- |
 | documents |             | Array | -      |         |
+| editors   |             | Array | -      |         |
 
 ## Events
 
@@ -12,6 +13,5 @@
 | ---------------------- | ---------- | ----------- |
 | assignEditorToDocument |            |
 | deleteAssignment       |            |
-| selectionChanged       |            |
 
 ---
