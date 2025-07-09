@@ -4,10 +4,10 @@
 
 | Prop name | Description | Type                | Values | Default       |
 | --------- | ----------- | ------------------- | ------ | ------------- |
-| opts      |             | TSIndexedAccessType | -      | () =&gt; ({}) |
+| opts      |             | TSIndexedAccessType | -      | () => ({}) |
 | isShown   |             | boolean             | -      | false         |
 
----
+***
 
 ## Usage
 
@@ -19,86 +19,78 @@ You must first create a component with the contents of the modal. In this exampl
 
 You must inject methods from `overlayModalMethods` to control the dialog:
 
-```
-<script setup lang="ts">
-import { overlayModalMethodsKey } from '../providers/providerKeys'
+    <script setup lang="ts">
+    import { overlayModalMethodsKey } from '../providers/providerKeys'
 
-const { ok, cancel } = inject(overlayModalMethodsKey)
+    const { ok, cancel } = inject(overlayModalMethodsKey)
 
-function save () {
-  // do some logic
-  ok()
-}
+    function save () {
+      // do some logic
+      ok()
+    }
 
-function close () {
-  cancel()
-}
+    function close () {
+      cancel()
+    }
 
-</script>
-```
+    </script>
 
 ### Trigger Your Modal
 
 From the page you want to trigger the modal, import the component you just created and inject the methods from `overlayModal`
 
-```
-<script setup lang="ts">
-  import { overlayModalKey } from '../providers/providerKeys'
-  import { UserEditModal } from '#components'
+    <script setup lang="ts">
+      import { overlayModalKey } from '../providers/providerKeys'
+      import { UserEditModal } from '#components'
 
-  const { openOverlayModal } = inject(overlayModalKey)
+      const { openOverlayModal } = inject(overlayModalKey)
 
-  function editUser (userId) {
-    openOverlayModal({
-      component: UserEditModal,
-      componentProps: {
-        id: userId
+      function editUser (userId) {
+        openOverlayModal({
+          component: UserEditModal,
+          componentProps: {
+            id: userId
+          }
+        })
       }
-    })
-  }
-</script>
-```
+    </script>
 
 In the above example, the property `component` refers to the component to display in the modal frame, while the property `componentProps` is an object of properties to bind to the component.
 
 You can also close the modal from the trigger context using the injected method `closeOverlayModal`, e.g.:
 
-```
-<script setup lang="ts">
-  import { overlayModalKey } from '../providers/providerKeys'
-  import { UserEditModal } from '#components'
+    <script setup lang="ts">
+      import { overlayModalKey } from '../providers/providerKeys'
+      import { UserEditModal } from '#components'
 
-  const { openOverlayModal, closeOverlayModal } = inject(overlayModalKey)
+      const { openOverlayModal, closeOverlayModal } = inject(overlayModalKey)
 
-  function editUser (userId) {
-    openOverlayModal({
-      component: UserEditModal,
-      componentProps: {
-        id: userId
+      function editUser (userId) {
+        openOverlayModal({
+          component: UserEditModal,
+          componentProps: {
+            id: userId
+          }
+        })
+
+        // automatically close after 5 seconds
+        setTimeout(() => {
+          closeOverlayModal()
+        }, 5000)
       }
-    })
-
-    // automatically close after 5 seconds
-    setTimeout(() => {
-      closeOverlayModal()
-    }, 5000)
-  }
-</script>
-```
+    </script>
 
 ## Display Options
 
 You can display a modal on the right side of the screen by setting `mode: 'side'` when calling `openOverlayModal()`:
 
-```
-openOverlayModal({
-  component: UserEditModal,
-  componentProps: {
-    id: userId
-  },
-  mode: 'side'
-})
-```
+    openOverlayModal({
+      component: UserEditModal,
+      componentProps: {
+        id: userId
+      },
+      mode: 'side'
+    })
 
 If omitted, the default is `overlay`.
 
@@ -106,23 +98,21 @@ If omitted, the default is `overlay`.
 
 To perform actions after the modal is closed or to pass data back to the context that triggered the modal, you can await the `openOverlayModal` method (which returns a promise).
 
-- Calling `ok()` from the dialog will resolve the promise (with any data passed as an argument).
-- Calling `cancel()` from the dialog will reject the promise.
+*   Calling `ok()` from the dialog will resolve the promise (with any data passed as an argument).
+*   Calling `cancel()` from the dialog will reject the promise.
 
 Example usage:
 
-```
-async function editUser (userId) {
-  try {
-    const result = await openOverlayModal({
-      component: UserEditModal,
-      componentProps: {
-        id: userId
+    async function editUser (userId) {
+      try {
+        const result = await openOverlayModal({
+          component: UserEditModal,
+          componentProps: {
+            id: userId
+          }
+        })
+        // result = data passed to ok(), e.g. ok({ success: true })
+      } catch (err) {
+        // the cancel() method was called
       }
-    })
-    // result = data passed to ok(), e.g. ok({ success: true })
-  } catch (err) {
-    // the cancel() method was called
-  }
-}
-```
+    }

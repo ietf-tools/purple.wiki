@@ -10,4 +10,4 @@
 | isLastComment  |             | boolean        | -      |         |
 | reloadComments |             | TSFunctionType | -      |         |
 
----
+***

@@ -8,4 +8,4 @@
 | labels    |             | Array  | -      |         |
 | value     |             | number | -      |         |
 
----
+***

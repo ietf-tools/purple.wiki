@@ -7,4 +7,4 @@
 | draftName      |             | string         | -      |         |
 | reloadComments |             | TSFunctionType | -      |         |
 
----
+***

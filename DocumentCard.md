@@ -9,4 +9,4 @@
 | editors                 |             | Array            | -      |         |
 | editorAssignedDocuments |             | Record           | -      |         |
 
----
+***

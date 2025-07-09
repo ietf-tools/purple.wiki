@@ -4,8 +4,8 @@
 
 | Prop name  | Description           | Type   | Values | Default         |
 | ---------- | --------------------- | ------ | ------ | --------------- |
-| labels     | Available labels      | Array  | -      | () =&gt; []     |
-| modelValue | ids of applied labels | Array  | -      | () =&gt; []     |
+| labels     | Available labels      | Array  | -      | () => \[]     |
+| modelValue | ids of applied labels | Array  | -      | () => \[]     |
 | label      | Component UI label    | string | -      | 'Choose labels' |
 
 ## Events
@@ -14,7 +14,7 @@
 | ----------------- | ---------- | ----------- |
 | update:modelValue |            |
 
----
+***
 
 ## Usage
 

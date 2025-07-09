@@ -11,4 +11,4 @@
 | class     |             | VueStyleClass | -      |           |
 | size      |             | union         | -      | 'medium'  |
 
----
+***

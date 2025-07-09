@@ -4,7 +4,7 @@
 
 | Prop name | Description | Type   | Values | Default     |
 | --------- | ----------- | ------ | ------ | ----------- |
-| tabs      |             | Array  | -      | () =&gt; [] |
+| tabs      |             | Array  | -      | () => \[] |
 | selected  |             | string | -      |             |
 
----
+***

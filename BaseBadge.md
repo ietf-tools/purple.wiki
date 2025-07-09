@@ -13,4 +13,4 @@
 | ------- | -------------------------------------------------------- | -------- |
 | default | Optional badge content. Appears after the label, if any. |          |
 
----
+***

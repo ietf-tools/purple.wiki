@@ -7,4 +7,4 @@
 | name      | Display name                       | string | -      |         |
 | desc      | Extended description of the option | string | -      |         |
 
----
+***
