@@ -2,9 +2,8 @@
 
 ## Props
 
-| Prop name | Description | Type    | Values | Default |
-| --------- | ----------- | ------- | ------ | ------- |
-| label     |             | Label   | -      |         |
-| create    |             | boolean | -      |         |
+| Prop name | Description | Type  | Values | Default |
+| --------- | ----------- | ----- | ------ | ------- |
+| label     |             | union | -      |         |
 
 ***
