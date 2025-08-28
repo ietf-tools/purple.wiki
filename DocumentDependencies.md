@@ -2,11 +2,10 @@
 
 ## Props
 
-| Prop name       | Description | Type   | Values | Default |
-| --------------- | ----------- | ------ | ------ | ------- |
-| draftName       |             | string | -      |         |
-| id              |             | number | -      |         |
-| relatedDocsInfo |             | Record | -      |         |
-| people          |             | Array  | -      |         |
+| Prop name | Description | Type   | Values | Default |
+| --------- | ----------- | ------ | ------ | ------- |
+| draftName |             | string | -      |         |
+| id        |             | number | -      |         |
+| people    |             | Array  | -      |         |
 
 ***
