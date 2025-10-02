@@ -1,0 +1,9 @@
+# WorkloadSummary
+
+## Props
+
+| Prop name | Description | Type              | Values | Default |
+| --------- | ----------- | ----------------- | ------ | ------- |
+| workload  |             | RpcPersonWorkload | -      |         |
+
+***

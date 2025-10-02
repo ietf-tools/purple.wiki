@@ -6,6 +6,7 @@
 | --------- | ------------------- | --------- | ------ | -------- |
 | label     | Label text          | string    | -      | ''       |
 | color     | Tailwind color name | ColorEnum | -      | 'violet' |
+| size      |                     | union     | -      | 'xs'     |
 
 ## Slots
 
