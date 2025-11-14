@@ -1,0 +1,10 @@
+# FinalReview
+
+## Props
+
+| Prop name    | Description | Type         | Values | Default |
+| ------------ | ----------- | ------------ | ------ | ------- |
+| name         |             | string       | -      |         |
+| headingLevel |             | HeadingLevel | -      | 2       |
+
+***
