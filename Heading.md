@@ -4,8 +4,8 @@
 
 | Prop name    | Description | Type         | Values | Default |
 | ------------ | ----------- | ------------ | ------ | ------- |
-| class        |             | string       | -      |         |
 | headingLevel |             | HeadingLevel | -      |         |
+| class        |             | string       | -      |         |
 
 ## Slots
 
