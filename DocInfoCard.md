@@ -2,10 +2,11 @@
 
 ## Props
 
-| Prop name | Description | Type   | Values | Default |
-| --------- | ----------- | ------ | ------ | ------- |
-| rfcToBe   |             | union  | -      |         |
-| draftName |             | string | -      |         |
+| Prop name  | Description | Type    | Values | Default |
+| ---------- | ----------- | ------- | ------ | ------- |
+| rfcToBe    |             | union   | -      |         |
+| draftName  |             | string  | -      |         |
+| isReadOnly |             | boolean | -      |         |
 
 ## Events
 
