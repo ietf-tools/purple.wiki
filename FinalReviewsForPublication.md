@@ -8,5 +8,6 @@
 | error        |             | NuxtError              | -      |         |
 | status       |             | AsyncDataRequestStatus | -      |         |
 | headingLevel |             | HeadingLevel           | -      | 2       |
+| people       |             | Array                  | -      |         |
 
 ***

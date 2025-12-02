@@ -6,5 +6,6 @@
 | ------------ | ----------- | ------------ | ------ | ------- |
 | name         |             | string       | -      |         |
 | headingLevel |             | HeadingLevel | -      | 2       |
+| people       |             | Array        | -      |         |
 
 ***
