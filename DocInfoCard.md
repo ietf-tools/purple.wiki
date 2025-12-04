@@ -2,11 +2,12 @@
 
 ## Props
 
-| Prop name  | Description | Type    | Values | Default |
-| ---------- | ----------- | ------- | ------ | ------- |
-| rfcToBe    |             | union   | -      |         |
-| draftName  |             | string  | -      |         |
-| isReadOnly |             | boolean | -      |         |
+| Prop name  | Description | Type           | Values | Default |
+| ---------- | ----------- | -------------- | ------ | ------- |
+| rfcToBe    |             | union          | -      |         |
+| draftName  |             | string         | -      |         |
+| isReadOnly |             | boolean        | -      |         |
+| refresh    |             | TSFunctionType | -      |         |
 
 ## Events
 
