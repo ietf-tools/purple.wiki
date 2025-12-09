@@ -2,10 +2,10 @@
 
 ## Props
 
-| Prop name  | Description | Type            | Values | Default |
-| ---------- | ----------- | --------------- | ------ | ------- |
-| name       |             | string          | -      |         |
-| ianaAction |             | IANAActionsEnum | -      |         |
-| onSuccess  |             | TSFunctionType  | -      |         |
+| Prop name | Description | Type           | Values | Default |
+| --------- | ----------- | -------------- | ------ | ------- |
+| name      |             | string         | -      |         |
+| rfcToBe   |             | RfcToBe        | -      |         |
+| onSuccess |             | TSFunctionType | -      |         |
 
 ***
