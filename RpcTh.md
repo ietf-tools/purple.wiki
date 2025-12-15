@@ -4,6 +4,7 @@
 
 | Prop name     | Description | Type    | Values | Default |
 | ------------- | ----------- | ------- | ------ | ------- |
+| columnName    |             | string  | -      |         |
 | isSortable    |             | boolean | -      |         |
 | sortDirection |             | union   | -      |         |
 
