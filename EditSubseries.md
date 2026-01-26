@@ -8,4 +8,10 @@
 | initialSubseries |             | union               | -      |         |
 | onSuccess        |             | TSFunctionType      | -      |         |
 
+## Slots
+
+| Name    | Description | Bindings |
+| ------- | ----------- | -------- |
+| default |             |          |
+
 ***
