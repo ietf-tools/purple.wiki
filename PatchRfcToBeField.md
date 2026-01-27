@@ -7,7 +7,7 @@
 | draftName  |             | NonNullable    | -      |         |
 | isReadOnly |             | boolean        | -      |         |
 | uiMode     |             | UIMode         | -      |         |
-| key        |             | TSTypeOperator | -      |         |
+| fieldName  |             | TSTypeOperator | -      |         |
 | onSuccess  |             | TSFunctionType | -      |         |
 
 ## Slots
