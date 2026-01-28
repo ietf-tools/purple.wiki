@@ -5,7 +5,7 @@
 | Prop name    | Description | Type         | Values | Default |
 | ------------ | ----------- | ------------ | ------ | ------- |
 | headingLevel |             | HeadingLevel | -      |         |
-| class        |             | string       | -      |         |
+| class        |             | union        | -      |         |
 
 ## Slots
 
