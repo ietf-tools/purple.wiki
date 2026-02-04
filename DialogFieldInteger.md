@@ -8,6 +8,5 @@
 | label       |             | string  | -      |         |
 | disabled    |             | boolean | -      |         |
 | placeholder |             | string  | -      |         |
-| isMultiline |             | -       | -      | false   |
 
 ***
