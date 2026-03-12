@@ -7,5 +7,6 @@
 | rowCount    |             | number | -      |         |
 | columnCount |             | number | -      |         |
 | status      |             | union  | -      |         |
+| error       |             | union  | -      |         |
 
 ***
