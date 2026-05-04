@@ -8,4 +8,10 @@
 | rfcToBe   |             | RfcToBe | -      |         |
 | people    |             | Array   | -      |         |
 
+## Events
+
+| Event name         | Properties | Description |
+| ------------------ | ---------- | ----------- |
+| assignmentsChanged |            |
+
 ***
