@@ -9,8 +9,9 @@
 
 ## Slots
 
-| Name    | Description | Bindings |
-| ------- | ----------- | -------- |
-| actions |             |          |
+| Name        | Description | Bindings |
+| ----------- | ----------- | -------- |
+| titleSuffix |             |          |
+| actions     |             |          |
 
 ***
