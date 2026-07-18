@@ -6,7 +6,7 @@
 | --------- | ----------- | ------ | ------ | ------- |
 | term      |             | string | -      |         |
 | details   |             | string | -      |         |
-| spacing   |             | union  | -      | "large" |
+| spacing   |             | union  | -      | 'large' |
 
 ## Slots
 
