@@ -12,6 +12,7 @@
 | Name        | Description | Bindings |
 | ----------- | ----------- | -------- |
 | titleSuffix |             |          |
+| description |             |          |
 | actions     |             |          |
 
 ***
